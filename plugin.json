@@ -3,6 +3,7 @@
   "name": "Hue Manager",
   "description": "Control your Philips Hue lights directly from DMS.",
   "version": "0.5.0",
+  "requires_dms": ">=2.0.0",
   "author": "derethil",
   "icon": "lightbulb_2",
   "type": "widget",

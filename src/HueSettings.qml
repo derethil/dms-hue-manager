@@ -3,6 +3,7 @@ import QtQuick.Controls
 import qs.Common
 import qs.Modules.Plugins
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -217,7 +218,7 @@ PluginSettings {
                 }
             }
 
-            DankButton {
+            DButton {
                 id: syncNowButton
                 width: parent.width
                 text: "Sync Now"

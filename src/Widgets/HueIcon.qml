@@ -1,8 +1,9 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
-DankIcon {
+DIcon {
     property bool isOpen: false
     property int barThickness: 0
     property bool isError: false

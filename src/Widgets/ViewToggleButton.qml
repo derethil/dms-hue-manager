@@ -1,6 +1,7 @@
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Rectangle {
     id: root
@@ -14,7 +15,7 @@ Rectangle {
     radius: Theme.cornerRadius
     color: isActive ? Theme.primaryHover : mouseArea.containsMouse ? Theme.surfaceHover : "transparent"
 
-    DankIcon {
+    DIcon {
         anchors.centerIn: parent
         name: root.iconName
         size: Theme.iconSizeSmall

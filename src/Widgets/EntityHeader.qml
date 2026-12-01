@@ -2,6 +2,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../utils/Entities.js" as EntityUtils
 
 StyledRect {
@@ -23,7 +24,7 @@ StyledRect {
         color: toggleEntityMouseArea.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
         radius: Theme.cornerRadius
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             name: root.entity.icon
             size: Theme.iconSize
@@ -106,7 +107,7 @@ StyledRect {
         color: chevronMouseArea.containsMouse ? Theme.surfaceHover : "transparent"
         radius: Theme.cornerRadius
 
-        DankIcon {
+        DIcon {
             anchors.centerIn: parent
             anchors.verticalCenterOffset: Theme.spacingXS / 2
             name: "keyboard_arrow_down"
