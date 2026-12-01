@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 import "../utils/Entities.js" as EntityUtils
 
 Item {
@@ -38,7 +39,7 @@ Item {
             anchors.leftMargin: Theme.spacingL
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 anchors.verticalCenter: parent.verticalCenter
                 name: actionItem.icon
                 size: Theme.iconSizeSmall
@@ -81,7 +82,7 @@ Item {
             icon: "power_settings_new"
             label: "Power"
 
-            DankToggle {
+            DToggle {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.right: parent.right
                 anchors.rightMargin: Theme.spacingL
@@ -103,7 +104,7 @@ Item {
             icon: "brightness_6"
             label: "Brightness"
 
-            DankSlider {
+            DSlider {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.right: parent.right
                 anchors.rightMargin: Theme.spacingL
@@ -206,7 +207,7 @@ Item {
             icon: "thermostat"
             label: "Temperature"
 
-            DankSlider {
+            DSlider {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.right: parent.right
                 anchors.rightMargin: Theme.spacingL
@@ -248,7 +249,7 @@ Item {
             icon: "auto_awesome_motion"
             label: "Scene"
 
-            DankDropdown {
+            DDropdown {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.right: parent.right
                 anchors.rightMargin: Theme.spacingL
@@ -276,7 +277,7 @@ Item {
                 return count === 1 ? "1 Light" : `${count} Lights`;
             }
 
-            DankIcon {
+            DIcon {
                 anchors.verticalCenter: parent.verticalCenter
                 anchors.right: parent.right
                 anchors.rightMargin: Theme.spacingL

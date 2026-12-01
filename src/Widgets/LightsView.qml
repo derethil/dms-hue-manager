@@ -2,6 +2,7 @@ import Quickshell
 import QtQuick
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -76,7 +77,7 @@ Item {
                     }
                 }
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: "arrow_back"
                     size: Theme.iconSizeSmall
@@ -109,7 +110,7 @@ Item {
         }
     }
 
-    DankListView {
+    DListView {
         id: lightsList
         width: parent.width
         height: root.popoutHeight - 46 - Theme.spacingM * 2
